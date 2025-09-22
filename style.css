@@ -1,0 +1,126 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: arial;
+   
+}
+body{
+       background-color: #f2f4f7;
+
+}
+
+.boxes{
+   background-color: #f2f4f7;
+   width: 100%;
+   height: 100vh;
+   display: flex;
+   flex-direction: column;
+   width: 85%;
+}
+.box1>p>img{
+    margin-left: 170px;
+    margin-bottom: 5px;
+     margin-top: 100px;
+
+    
+}
+.box1>.para{
+    font-family: arial;
+    font-size: 25px;
+     width: 70%;
+     margin-top: 5px;
+     margin-left: 170px;
+   
+}
+
+.box2{
+background-color: white;
+ box-shadow: rgb(38, 57, 77) 0px 20px 30px -10px;
+ width: 500px;
+ height: 380px;
+ margin-top: 50px;
+ padding-top: 12px;
+ border-radius: 5px;
+ margin-left: 350px;
+
+
+ 
+
+}
+
+.inp{
+     margin: 10px;
+     
+    
+}
+input{
+    background-color: white;
+    width: 85%;
+    height: 40px;
+    margin-left:19px;
+    margin-top:15px ;
+    margin-right: 20px;
+    border-radius: 5px;
+    border: 1px solid rgba(173, 168, 168, 0.877);
+    padding: 10px;
+    outline: none;
+}
+input:hover{
+    border:1px solid #0f64d3;
+}
+
+.but1>button{
+    width: 90%;
+    margin-top: 15px;
+    border-radius: 5px;
+    height: 50px;
+    margin-left: 20px;
+    margin-right: 19px;
+    background-color: #0866ff;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    border: 1px solid white;
+    cursor: pointer;
+}
+.but1>button:hover{
+     background-color: #2377fd;
+}
+.for{
+    text-align: center;
+    margin-top: 10px;
+    color: #2377fd;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+.for:hover{
+    text-decoration: underline;
+}
+
+hr{
+    width: 89%;
+    margin-left: 20px;
+      
+}
+.but2{
+    text-align: center;
+}
+.but2>button{
+    margin: 20px;
+    width: 45%;
+    height: 50px;
+    border-radius: 6px;
+    border:1px solid white ;
+    background-color: #42b72a;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.but2>button:hover{
+    background-color: #399726;
+
+}
+
+
+
